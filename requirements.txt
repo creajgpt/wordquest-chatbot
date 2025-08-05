@@ -1,4 +1,4 @@
-flask
-google-cloud-dialogflow
-google-generativeai
-gunicorn
+flask==3.0.3
+google-cloud-dialogflow==2.41.2
+google-generativeai==0.8.5
+gunicorn==23.0.0
